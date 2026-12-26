@@ -1,0 +1,631 @@
+{
+ "_leia": "Conteúdo do app Onde comer e serviços no Rosa. 'comer' vem do guia gastronômico do anfitrião: 'secao' (ids de 'secoes'), 'regiao' (ids de 'regioes'), 'preco' 1 a 3 ($ até R$60 · $$ até 130 · $$$ acima, por pessoa) ou null (sem preço), 'mapa' null = sem endereço (delivery), 'curto' = nome curto na grade. 'grupos': faixas de cozinha, cada uma junta seções. 'comer_revisado' = mês da última revisão. 'utilidades': serviços ('tipo' saude, farm, merc, carro, chave; 'local' aparece embaixo do nome; 'ordem' põe primeiro; 'conferir': true = baixa confiança, só aparece na prévia). Campos com _ no começo são notas internas (fontes) e não vão para a página. Nunca coloque telefone neste arquivo: o site é público e a página não é gerada se houver um.",
+ "comer": [
+  {
+   "id": "refugio",
+   "nome": "Refúgio do Pescador",
+   "secao": "frutos",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Mais de 20 anos de casa, horta própria e lareira. Peça a vieira com bacon ou o arroz de polvo.", "es": "Más de 20 años, huerta propia y hogar a leña. Pedí la vieira con panceta o el arroz con pulpo."},
+   "preco": 3,
+   "mapa": "Refúgio do Pescador, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "engenho",
+   "nome": "Engenho do Mar",
+   "secao": "frutos",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Cozinha internacional com técnica brasileira e vista para a praia: spaghetti di mare e risoto de camarão.", "es": "Cocina internacional con técnica brasileña y vista a la playa: spaghetti di mare y risotto de camarón."},
+   "preco": null,
+   "mapa": "Engenho do Mar, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "san-diego",
+   "nome": "San Diego",
+   "secao": "areia",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Tex-mex e frutos do mar com vista panorâmica da praia; ótimo para almoço e drinks.", "es": "Tex-mex y mariscos con vista panorámica de la playa; ideal para almorzar y tomar algo."},
+   "preco": 2,
+   "mapa": "San Diego, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "maram",
+   "nome": "Maram Beach Garden",
+   "secao": "areia",
+   "regiao": "rosa",
+   "onde": {"pt": "Na areia da Praia do Rosa", "es": "En la arena de Praia do Rosa"},
+   "desc": {"pt": "Mesa direto na praia. Clientes relatam estacionamento de R$ 100 a 120.", "es": "Mesa directo en la playa. Clientes cuentan que el estacionamiento cuesta R$ 100 a 120."},
+   "preco": 3,
+   "mapa": "Maram Beach Garden, Praia do Rosa, Imbituba SC",
+   "curto": "Maram",
+   "_fonte_estac": "Tripadvisor, avaliações de 2026 (conferência 25/12/2026)"
+  },
+  {
+   "id": "tartaruga",
+   "nome": "Restaurante Tartaruga",
+   "secao": "areia",
+   "regiao": "ibiraquera",
+   "onde": {"pt": "Praia de Ibiraquera", "es": "Praia de Ibiraquera"},
+   "desc": {"pt": "Frutos do mar em porções grandes para dividir.", "es": "Mariscos en porciones grandes para compartir."},
+   "preco": 2,
+   "mapa": "Restaurante Tartaruga, Ibiraquera, Imbituba SC",
+   "curto": "Tartaruga"
+  },
+  {
+   "id": "ragu",
+   "nome": "Ragu Cucina",
+   "secao": "italiana",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Massas e risotos caseiros.", "es": "Pastas y risottos caseros."},
+   "preco": 3,
+   "mapa": "Ragù Cucina, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "favaro",
+   "nome": "Fávarô Bistrô",
+   "secao": "italiana",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Mediterrâneo dentro de um engenho centenário, com vista para a lagoa e o mar.", "es": "Mediterráneo dentro de un antiguo ingenio centenario, con vista a la laguna y al mar."},
+   "preco": 3,
+   "mapa": "Fávarô Bistrô, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "issho",
+   "nome": "Issho",
+   "secao": "japonesa",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Japonês no meio da mata nativa; muita gente considera o melhor sushi da região.", "es": "Japonés en medio del monte nativo; muchos lo consideran el mejor sushi de la zona."},
+   "preco": 2,
+   "mapa": "Issho, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "sushi-rosa",
+   "nome": "Sushi Rosa",
+   "secao": "japonesa",
+   "regiao": "rosa",
+   "onde": {"pt": "Delivery", "es": "Delivery"},
+   "desc": {"pt": "Do chef Rafael Tanaka; entrega nos chalés.", "es": "Del chef Rafael Tanaka; entrega en los chalés."},
+   "preco": 2,
+   "mapa": null
+  },
+  {
+   "id": "ize-sushi",
+   "nome": "Ize Sushi",
+   "secao": "japonesa",
+   "regiao": "rosa",
+   "onde": {"pt": "Centrinho do Rosa, Rua Seu Mané Chico, sala 2.", "es": "Centrinho del Rosa, Rua Seu Mané Chico, sala 2."},
+   "desc": {"pt": "Sushi e sashimi, no local ou por entrega.", "es": "Sushi y sashimi, en el local o con entrega."},
+   "preco": 2,
+   "mapa": "Ize Sushi, Rua Seu Mané Chico, Praia do Rosa, Imbituba SC",
+   "_fonte": "Instagram @izesushipdr; quefazernorosa.com.br/restaurantes; Overture Maps 2026-12-16 (confiança 0,43)"
+  },
+  {
+   "id": "sea",
+   "nome": "Sea Restaurant",
+   "secao": "autoral",
+   "regiao": "ibiraquera",
+   "onde": {"pt": "Ibiraquera", "es": "Ibiraquera"},
+   "desc": {"pt": "Degustação autoral de sete etapas do chef Enzo Ceccin (ex-MasterChef Profissionais), só com reserva; o gelato de cogumelos é a assinatura da casa.", "es": "Degustación de autor en siete pasos del chef Enzo Ceccin (ex MasterChef Profesionales), solo con reserva; el gelato de hongos es la firma de la casa."},
+   "preco": 3,
+   "mapa": "Sea Restaurant, Ibiraquera, Imbituba SC",
+   "curto": "Sea"
+  },
+  {
+   "id": "nomad",
+   "nome": "NOMAD",
+   "secao": "autoral",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Cozinha cosmopolita do chef Pedro Amaral (bao de peixe, paella de frutos do mar); bom para jantar a dois.", "es": "Cocina cosmopolita del chef Pedro Amaral (bao de pescado, paella de mariscos); ideal para cenar en pareja."},
+   "preco": 3,
+   "mapa": "Nomad, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "prazeres",
+   "nome": "Prazeres da Gastronomia",
+   "secao": "autoral",
+   "regiao": "garopaba",
+   "onde": {"pt": "Palhocinha, Garopaba", "es": "Palhocinha, Garopaba"},
+   "desc": {"pt": "Restaurante e escola de culinária: técnica francesa com sabores mediterrâneos; a chef Rô apresenta os pratos à mesa.", "es": "Restaurante y escuela de cocina: técnica francesa con sabores mediterráneos; la chef Rô presenta los platos en la mesa."},
+   "preco": 3,
+   "mapa": "Prazeres da Gastronomia, Garopaba SC",
+   "curto": "Prazeres"
+  },
+  {
+   "id": "warth",
+   "nome": "Warth Beef and Beer",
+   "secao": "carnes",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Steakhouse rústica e caprichada.", "es": "Parrilla rústica y muy cuidada."},
+   "mapa": "Warth Beef and Beer, Praia do Rosa, Imbituba SC",
+   "curto": "Warth"
+  },
+  {
+   "id": "rincao",
+   "nome": "Rincão Parrilla",
+   "secao": "carnes",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Primeiro restaurante certificado de carne Hereford em SC.", "es": "Primer restaurante con certificación de carne Hereford en SC."},
+   "preco": 2,
+   "mapa": "Rincão Parrilla, Garopaba SC",
+   "curto": "Rincão"
+  },
+  {
+   "id": "marca-toro",
+   "nome": "Marca Toro Parrilla",
+   "secao": "carnes",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba, Ora Garden", "es": "Garopaba, Ora Garden"},
+   "desc": {"pt": "Cortes na parrilla, nhoque e drinks.", "es": "Cortes a la parrilla, ñoquis y tragos."},
+   "mapa": "Marca Toro Parrilla, Garopaba SC",
+   "curto": "Marca Toro"
+  },
+  {
+   "id": "chiang-mai",
+   "nome": "Chiang Mai",
+   "secao": "asiatica",
+   "regiao": "ibiraquera",
+   "onde": {"pt": "Ibiraquera", "es": "Ibiraquera"},
+   "desc": {"pt": "Tailandesa de chef; só jantar, de quarta a sábado.", "es": "Tailandesa de autor; solo cena, de miércoles a sábado."},
+   "preco": 3,
+   "mapa": "Chiang Mai Thai, Ibiraquera, Imbituba SC"
+  },
+  {
+   "id": "tigre",
+   "nome": "Tigre Asiático",
+   "secao": "asiatica",
+   "regiao": "rosa",
+   "onde": {"pt": "Centrinho do Rosa", "es": "Centrito del Rosa"},
+   "desc": {"pt": "Ambiente balinês; prefira os curries tailandeses e indonésios.", "es": "Ambiente balinés; mejor los curries tailandeses e indonesios."},
+   "preco": 2,
+   "mapa": "Tigre Asiático, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "himola",
+   "nome": "Hímola Ristorante",
+   "secao": "pizza",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "preco": 1,
+   "desc": {"pt": "Pizzas e cozinha italiana, no Rosa.", "es": "Pizzas y cocina italiana, en el Rosa."},
+   "mapa": "Hímola Ristorante, Praia do Rosa, Imbituba SC",
+   "curto": "Hímola"
+  },
+  {
+   "id": "grano",
+   "nome": "Grano Pizzeria Napoletana",
+   "secao": "pizza",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Napolitana de verdade, com farinha 00.", "es": "Napolitana de verdad, con harina 00."},
+   "preco": 2,
+   "mapa": "Grano Pizzeria Napoletana, Garopaba SC",
+   "curto": "Grano"
+  },
+  {
+   "id": "guna",
+   "nome": "Guna Hamburgueria",
+   "secao": "burger",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "A mais popular da cidade, com carne na brasa e o aioli da casa. Todos os dias.", "es": "La más popular de la ciudad, con carne a la brasa y el alioli de la casa. Todos los días."},
+   "preco": 2,
+   "mapa": "Guna Hamburgueria, Garopaba SC",
+   "curto": "Guna"
+  },
+  {
+   "id": "sabor-sul",
+   "nome": "Hamburgueria Sabor do Sul",
+   "secao": "burger",
+   "regiao": "garopaba",
+   "onde": {"pt": "Campo Duna, Garopaba", "es": "Campo Duna, Garopaba"},
+   "desc": {"pt": "Perto dos chalés, com delivery.", "es": "Cerca de los chalés, con delivery."},
+   "preco": 1,
+   "mapa": "Hamburgueria Sabor do Sul, Campo Duna, Garopaba SC",
+   "curto": "Sabor do Sul"
+  },
+  {
+   "id": "kumaras",
+   "nome": "Kumaras",
+   "secao": "veg",
+   "regiao": "garopaba",
+   "onde": {"pt": "Encantada, Garopaba", "es": "Encantada, Garopaba"},
+   "desc": {"pt": "Vegetariano com vista para a lagoa e os morros.", "es": "Vegetariano con vista a la laguna y los morros."},
+   "preco": 2,
+   "mapa": "Kumaras, Garopaba SC"
+  },
+  {
+   "id": "broto",
+   "nome": "Brotô",
+   "secao": "veg",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Comida natural com terraço.", "es": "Comida natural con terraza."},
+   "preco": 2,
+   "mapa": "Brotô Restaurante, Garopaba SC"
+  },
+  {
+   "id": "madre",
+   "nome": "Madre",
+   "secao": "veg",
+   "regiao": "rosa",
+   "onde": {"pt": "Perto do Centrinho do Rosa", "es": "Cerca del Centrito del Rosa"},
+   "desc": {"pt": "Buffet de almoço da chef Morgana, livre ou por quilo, com muitas opções vegetarianas e veganas; o ceviche de frutas é a estrela. Segunda a sábado, só almoço. Tem lareira e espaço para crianças.", "es": "Buffet de almuerzo de la chef Morgana, libre o por kilo, con muchas opciones vegetarianas y veganas; el ceviche de frutas es la estrella. De lunes a sábado, solo almuerzo. Tiene hogar a leña y espacio para niños."},
+   "preco": 1,
+   "mapa": "Madre, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "cafezao",
+   "nome": "Cafezão do Rosa",
+   "secao": "cafes",
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa", "es": "Praia do Rosa"},
+   "desc": {"pt": "Café da manhã com waffle e terraço.", "es": "Desayuno con waffles y terraza."},
+   "preco": 1,
+   "mapa": "Cafezão do Rosa, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "mawa",
+   "nome": "Mawa Café",
+   "secao": "cafes",
+   "regiao": "rosa",
+   "onde": {"pt": "Rosa Norte", "es": "Rosa Norte"},
+   "desc": {"pt": "Café da manhã; bom para trabalhar no notebook.", "es": "Desayuno; bueno para trabajar con la notebook."},
+   "preco": 1,
+   "mapa": "MAWA Café, Praia do Rosa, Imbituba SC"
+  },
+  {
+   "id": "cafecito",
+   "nome": "Cafecito Co.",
+   "secao": "cafes",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Torrefação de cafés especiais.", "es": "Tostadero de cafés de especialidad."},
+   "preco": 1,
+   "mapa": "Cafecito Co, Garopaba SC"
+  },
+  {
+   "id": "belem",
+   "nome": "Belém Casa do Pão",
+   "secao": "padarias",
+   "regiao": "rosa",
+   "onde": {"pt": "Estrada GRP-396, 1285 (estrada do Rosa/Ouvidor).", "es": "Estrada GRP-396, 1285 (camino del Rosa/Ouvidor)."},
+   "desc": {"pt": "Padaria artesanal pertinho dos chalés; o croissant e o café são os destaques. Quarta a domingo.", "es": "Panadería artesanal muy cerca de los chalés; el croissant y el café son lo mejor. De miércoles a domingo."},
+   "preco": 1,
+   "mapa": "Belém Casa do Pão, Estrada GRP-396 1285, Garopaba SC",
+   "curto": "Belém",
+   "_fonte": "restaurantguru.com.br/Belem-Bakery-Imbituba (conferência 25/12/2026)"
+  },
+  {
+   "id": "leggero",
+   "nome": "Leggero Bakery",
+   "secao": "padarias",
+   "regiao": "ibiraquera",
+   "onde": {"pt": "Ibiraquera", "es": "Ibiraquera"},
+   "desc": {"pt": "Fermentação natural; a mais perto do Rosa.", "es": "Masa madre; la más cercana al Rosa."},
+   "preco": 1,
+   "mapa": "Leggero Bakery, Ibiraquera, Imbituba SC"
+  },
+  {
+   "id": "pureza",
+   "nome": "Pureza Pães",
+   "secao": "padarias",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Fermentação natural e viennoiserie.", "es": "Masa madre y viennoiserie."},
+   "preco": 1,
+   "mapa": "Pureza Pães, Garopaba SC"
+  },
+  {
+   "id": "shakers",
+   "nome": "The Shakers",
+   "secao": "sorvetes",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Milkshakes e sorvetes; o mais famoso da cidade.", "es": "Milkshakes y helados; el más famoso de la ciudad."},
+   "preco": 1,
+   "mapa": "The Shakers, Garopaba SC"
+  },
+  {
+   "id": "gelomel",
+   "nome": "Gelomel",
+   "secao": "sorvetes",
+   "regiao": "garopaba",
+   "onde": {"pt": "Garopaba", "es": "Garopaba"},
+   "desc": {"pt": "Tradição desde 1977: restaurante e sorveteria na beira-mar e loja de sorvete artesanal no centro.", "es": "Tradición desde 1977: restaurante y heladería frente al mar y local de helado artesanal en el centro."},
+   "mapa": "Gelomel, Garopaba SC"
+  },
+  {
+   "id": "zado",
+   "nome": "Bar do Zado",
+   "secao": "bares",
+   "regiao": "ferrugem",
+   "onde": {"pt": "Canto da Praia da Ferrugem", "es": "Extremo de la Praia da Ferrugem"},
+   "desc": {"pt": "Clássico de fim de tarde; aceita cães e crianças.", "es": "Clásico del atardecer; acepta perros y niños."},
+   "preco": 1,
+   "mapa": "Bar do Zado, Praia da Ferrugem, Garopaba SC"
+  }
+ ],
+ "regioes": [["rosa", "Rosa", "Rosa"], ["ibiraquera", "Ibiraquera", "Ibiraquera"], ["garopaba", "Garopaba", "Garopaba"], ["ferrugem", "Ferrugem", "Ferrugem"], ["imbituba", "Imbituba", "Imbituba"], ["siriu", "Siriú", "Siriú"]],
+ "secoes": [["frutos", "Frutos do mar e cozinha açoriana", "Mariscos y cocina azoriana", "Frutos do mar", "Mariscos"], ["areia", "Pé na areia", "En la arena", "Pé na areia", "En la arena"], ["italiana", "Italiana e mediterrânea", "Italiana y mediterránea", "Italiana", "Italiana"], ["japonesa", "Japonesa, nikkei e peruana", "Japonesa, nikkei y peruana", "Japonesa e peruana", "Japonesa y peruana"], ["autoral", "Autoral, bistrôs e vista", "De autor, bistrós y vista", "Autoral", "De autor"], ["carnes", "Carnes e parrilla", "Carnes y parrilla", "Carnes", "Carnes"], ["asiatica", "Asiática e outras cozinhas", "Asiática y otras cocinas", "Asiática e outras", "Asiática y otras"], ["pizza", "Pizzarias", "Pizzerías", "Pizza", "Pizza"], ["burger", "Hambúrgueres", "Hamburguesas", "Hambúrguer", "Hamburguesas"], ["veg", "Vegetariana e natural", "Vegetariana y natural", "Vegetariana", "Vegetariana"], ["cafes", "Cafés e brunch", "Cafés y brunch", "Cafés", "Cafés"], ["padarias", "Padarias e confeitarias", "Panaderías y confiterías", "Padarias", "Panaderías"], ["sorvetes", "Sorvetes e açaí", "Helados y açaí", "Sorvetes", "Helados"], ["bares", "Bares", "Bares", "Bares", "Bares"], ["latina", "Latina", "Latina", "Latina", "Latina"]],
+ "comer_revisado": {"pt": "dez/2026", "es": "dic/2026"},
+ "utilidades": [
+  {
+   "id": "farma-rosa",
+   "nome": {"pt": "Farma Rosa", "es": "Farma Rosa"},
+   "onde": {"pt": "Farmácia no Centrinho do Rosa, Av. Porto Novo.", "es": "Farmacia en el Centrinho del Rosa, Av. Porto Novo."},
+   "mapa": "Farmácia Farmarosa, Avenida Porto Novo, Ibiraquera, Imbituba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12; CNPJ 17.051.450/0001-06 (ativa): Av. Porto Novo, Ibiraquera",
+   "tipo": "farm",
+   "curto": "Farma Rosa",
+   "local": {"pt": "Rosa", "es": "Rosa"}
+  },
+  {
+   "id": "panvel",
+   "nome": {"pt": "Panvel", "es": "Panvel"},
+   "onde": {"pt": "Rod. Abílio Manoel de Lima (SC-434), 3447, Campo D'Una, perto da entrada da Av. Porto Novo.", "es": "Rod. Abílio Manoel de Lima (SC-434), 3447, Campo D'Una, cerca de la entrada de la Av. Porto Novo."},
+   "mapa": "Panvel, Rodovia Abílio Manoel de Lima 3447, Campo Duna, Garopaba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12 (endereço); garopaba.sc 11/08/2025 (endereço e horário)",
+   "tipo": "farm",
+   "curto": "Panvel",
+   "local": {"pt": "Campo D'Una", "es": "Campo D'Una"}
+  },
+  {
+   "id": "farm-trabalhador",
+   "nome": {"pt": "Farmácias do Trabalhador", "es": "Farmácias do Trabalhador"},
+   "onde": {"pt": "Duas em Garopaba: na Rodovia SC-434, em Campo D'Una, e na Rua Ver. Laudelino Antônio Teixeira, na Ibiraquera.", "es": "Dos en Garopaba: en la Ruta SC-434, en Campo D'Una, y en la Rua Ver. Laudelino Antônio Teixeira, en Ibiraquera."},
+   "mapa": "Farmácias do Trabalhador, Rodovia SC-434, Campo Duna, Garopaba SC",
+   "conferir": false,
+   "_fonte": "site da rede (farmaciasdotrabalhador.com.br/garopaba); horário ambíguo, omitido",
+   "tipo": "farm",
+   "curto": "Do Trabalhador",
+   "local": {"pt": "Garopaba", "es": "Garopaba"}
+  },
+  {
+   "id": "mercado-silveira",
+   "nome": {"pt": "Supermercado Silveira", "es": "Supermercado Silveira"},
+   "onde": {"pt": "O que a casa indica. Rodovia SC-434, km 10, Campo D'Una.", "es": "El que recomienda la casa. Ruta SC-434, km 10, Campo D'Una."},
+   "mapa": "Supermercado Silveira, Rodovia SC-434 10864, Campo Duna, Garopaba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12; endereço: CNPJ 83.259.945/0002-30 (ativa)",
+   "tipo": "merc",
+   "curto": "Silveira",
+   "local": {"pt": "Campo D'Una", "es": "Campo D'Una"}
+  },
+  {
+   "id": "mercado-manentti",
+   "nome": {"pt": "Supermercado Manentti", "es": "Supermercado Manentti"},
+   "onde": {"pt": "Perto da casa, também indicado. Rua Ver. Laudelino Antônio Teixeira, 2876.", "es": "Cerca de la casa, también recomendado. Rua Ver. Laudelino Antônio Teixeira, 2876."},
+   "mapa": "Supermercados Manentti, Rua Vereador Laudelino Antônio Teixeira 2876, Garopaba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12; endereço: CNPJ 79.837.688/0013-52 (filial ativa, Garopaba)",
+   "tipo": "merc",
+   "curto": "Manentti",
+   "local": {"pt": "Porto Novo", "es": "Porto Novo"}
+  },
+  {
+   "id": "mercado-dunas",
+   "nome": {"pt": "Mercado Dunas do Ouvidor", "es": "Mercado Dunas do Ouvidor"},
+   "onde": {"pt": "O mais perto da casa, aberto até 1h. Menor e mais caro: bom para um aperto. Rua Ver. Laudelino Antônio Teixeira, 2229.", "es": "El más cercano a la casa, abierto hasta la 1 h. Más chico y más caro: sirve para un apuro. Rua Ver. Laudelino Antônio Teixeira, 2229."},
+   "mapa": "Mercado Dunas do Ouvidor, Rua Vereador Laudelino Antônio Teixeira 2229, Garopaba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12; endereço: CNPJ 52.659.416/0001-10 (ativa)",
+   "tipo": "merc",
+   "curto": "Dunas do Ouvidor",
+   "local": {"pt": "Porto Novo", "es": "Porto Novo"}
+  },
+  {
+   "id": "upa",
+   "nome": {"pt": "UPA 24 h de Garopaba", "es": "UPA 24 h de Garopaba"},
+   "onde": {"pt": "A emergência mais perto da casa, aberta o tempo todo. Rua Marques Guimarães, Centro de Garopaba.", "es": "La guardia más cercana a la casa, abierta siempre. Rua Marques Guimarães, centro de Garopaba."},
+   "mapa": "UPA 24h, Rua Marques Guimarães, Garopaba SC",
+   "conferir": false,
+   "_fonte": "CNES 4334817 (UPA municipal, sempre aberto); anfitrião 24/12",
+   "tipo": "saude",
+   "curto": "UPA 24 h",
+   "local": {"pt": "Garopaba", "es": "Garopaba"},
+   "ordem": 1
+  },
+  {
+   "id": "ubs-grama",
+   "nome": {"pt": "Posto de saúde do Grama (SUS)", "es": "Puesto de salud de Grama (SUS)"},
+   "onde": {"pt": "O mais perto da casa, na estrada para o Ouvidor. Segunda a sexta, 8h às 17h. Para consultas, não para emergência.", "es": "El más cercano a la casa, en el camino al Ouvidor. Lunes a viernes, 8 a 17 h. Para consultas, no para urgencias."},
+   "mapa": "Unidade Básica de Saúde Grama, Garopaba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12 (UBS Grama, estrada do Ouvidor); CNES 2555085 (seg–sex 8–17h; logradouro Estrada Geral de Ibiraquera)",
+   "tipo": "saude",
+   "curto": "UBS Grama",
+   "local": {"pt": "Grama", "es": "Grama"},
+   "ordem": 2
+  },
+  {
+   "id": "posto-saude",
+   "nome": {"pt": "Posto de saúde de Campo D'Una (SUS)", "es": "Puesto de salud de Campo D'Una (SUS)"},
+   "onde": {"pt": "Atende até meia-noite. Para consultas, não para emergência. Estrada Geral de Campo D'Una.", "es": "Atiende hasta la medianoche. Para consultas, no para urgencias. Estrada Geral de Campo D'Una."},
+   "mapa": "Unidade Básica de Saúde Campo Duna, Garopaba SC",
+   "conferir": false,
+   "_fonte": "CNES 2555174 (seg–sex 8–21h)",
+   "tipo": "saude",
+   "curto": "UBS Campo D'Una",
+   "local": {"pt": "Campo D'Una", "es": "Campo D'Una"},
+   "ordem": 3,
+   "_fonte_horario": "garopaba.sc/saude: até meia-noite desde 05/01/2026; dias da semana não informados"
+  },
+  {
+   "id": "combustivel",
+   "nome": {"pt": "Posto Amizade (combustível)", "es": "Posto Amizade (combustible)"},
+   "onde": {"pt": "Rodovia SC-434, km 10, Campo D'Una, perto do Supermercado Silveira.", "es": "Ruta SC-434, km 10, Campo D'Una, cerca del Supermercado Silveira."},
+   "mapa": "Posto Amizade, Rodovia SC-434 km 10, Campo Duna, Garopaba SC",
+   "conferir": false,
+   "_fonte": "Anfitrião 24/12 confirmou; endereço: coligado.com.br; bandeira não informada",
+   "tipo": "carro",
+   "curto": "Posto Amizade",
+   "local": {"pt": "Campo D'Una", "es": "Campo D'Una"}
+  },
+  {
+   "id": "leo-pitstop",
+   "nome": {"pt": "Leo Pitstop (mecânica)", "es": "Leo Pitstop (taller mecánico)"},
+   "onde": {"pt": "Mecânica de carro, perto da casa, ao lado do Mercado Dunas do Ouvidor. Rua Ver. Laudelino Antônio Teixeira (Porto Novo).", "es": "Mecánica del auto, cerca de la casa, al lado del Mercado Dunas do Ouvidor. Rua Ver. Laudelino Antônio Teixeira (Porto Novo)."},
+   "mapa": "Leo Pitstop, Rua Vereador Laudelino Antônio Teixeira, Garopaba SC",
+   "conferir": false,
+   "tipo": "carro",
+   "curto": "Leo Pitstop",
+   "local": {"pt": "Porto Novo", "es": "Porto Novo"},
+   "_fonte": "Anfitrião, 25/12/2026 (nome e localização, ao lado do Dunas do Ouvidor)"
+  },
+  {
+   "id": "chaveiro-rosa",
+   "nome": {"pt": "Chaveiro Praia do Rosa", "es": "Cerrajería Praia do Rosa"},
+   "onde": {"pt": "Chaves e fechaduras, perto da casa. Rua Ver. Laudelino Antônio Teixeira (Porto Novo), 3400, Grama.", "es": "Llaves y cerraduras, cerca de la casa. Rua Ver. Laudelino Antônio Teixeira (Porto Novo), 3400, Grama."},
+   "mapa": "Chaveiro Praia do Rosa, Rua Vereador Laudelino Antônio Teixeira 3400, Grama, Garopaba SC",
+   "conferir": false,
+   "tipo": "chave",
+   "curto": "Chaveiro Praia do Rosa",
+   "local": {"pt": "Porto Novo", "es": "Porto Novo"},
+   "_fonte": "Anfitrião, 25/12/2026"
+  }
+ ],
+ "grupos": [
+  [
+   "mar",
+   "Frutos do mar",
+   "Mariscos",
+   ["frutos", "areia"]
+  ],
+  [
+   "doce",
+   "Cafés e doces",
+   "Cafés y dulces",
+   ["cafes", "padarias", "sorvetes"]
+  ],
+  [
+   "ita",
+   "Italiana e pizza",
+   "Italiana y pizza",
+   ["italiana", "pizza"]
+  ],
+  [
+   "asia",
+   "Japonesa e asiática",
+   "Japonesa y asiática",
+   ["japonesa", "asiatica"]
+  ],
+  [
+   "carne",
+   "Carnes",
+   "Carnes",
+   ["carnes", "burger"]
+  ],
+  [
+   "autoral",
+   "Autoral",
+   "De autor",
+   ["autoral"]
+  ],
+  [
+   "veg",
+   "Vegetariana",
+   "Vegetariana",
+   ["veg"]
+  ],
+  [
+   "bares",
+   "Bares",
+   "Bares",
+   ["bares"]
+  ]
+ ],
+ "_fora_do_app": [
+  {
+   "id": "nonna",
+   "nome": "Cantina Nonna Ines",
+   "secao": "italiana",
+   "regiao": "ibiraquera",
+   "onde": {"pt": "Ibiraquera", "es": "Ibiraquera"},
+   "desc": {"pt": "Buffet italiano no almoço, ótimo custo-benefício.", "es": "Buffet italiano al mediodía, muy buena relación precio-calidad."},
+   "preco": 1,
+   "mapa": "Cantina Nonna Ines, Ibiraquera, Imbituba SC",
+   "curto": "Nonna Ines",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  },
+  {
+   "id": "peruano",
+   "nome": "Peruano Restaurante",
+   "secao": "latina",
+   "regiao": "rosa",
+   "onde": {"pt": "Entrada do Rosa Norte", "es": "Entrada de Rosa Norte"},
+   "desc": {"pt": "Ceviche, lomo saltado e pisco, de chef formado no Le Cordon Bleu. Aceita cães.", "es": "Ceviche, lomo saltado y pisco, de un chef formado en Le Cordon Bleu. Acepta perros."},
+   "preco": 2,
+   "mapa": "Peruano Restaurante, Praia do Rosa, Imbituba SC",
+   "curto": "Peruano",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  },
+  {
+   "id": "rosa-ventos",
+   "nome": "Rosa dos Ventos",
+   "secao": "pizza",
+   "regiao": "garopaba",
+   "onde": {"pt": "SC-434, Garopaba", "es": "SC-434, Garopaba"},
+   "desc": {"pt": "Longa fermentação (48 a 72 h) e ingredientes italianos, do chef Maurício de Oliveira.", "es": "Fermentación larga (48 a 72 h) e ingredientes italianos, del chef Maurício de Oliveira."},
+   "preco": 2,
+   "mapa": "Pizzaria Rosa dos Ventos, Garopaba SC",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  },
+  {
+   "id": "bukit",
+   "nome": "Bukit",
+   "secao": "bares",
+   "regiao": "rosa",
+   "onde": {"pt": "Centrinho do Rosa", "es": "Centrito del Rosa"},
+   "desc": {"pt": "Música ao vivo e bons drinks.", "es": "Música en vivo y buenos tragos."},
+   "preco": 2,
+   "mapa": "Bukit Steak n Beer, Praia do Rosa, Imbituba SC",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  },
+  {
+   "id": "borracharia-silveira",
+   "nome": {"pt": "Borracharia Silveira", "es": "Gomería Silveira"},
+   "onde": {"pt": "Conserto de pneu. Rodovia SC-434, Campo D'Una. Endereço sem número nas fontes.", "es": "Arreglo de neumáticos. Ruta SC-434, Campo D'Una. Dirección sin número en las fuentes."},
+   "mapa": "Borracharia Silveira, Rodovia SC-434, Campo Duna, Garopaba SC",
+   "conferir": true,
+   "tipo": "carro",
+   "curto": "Borracharia Silveira",
+   "local": {"pt": "Campo D'Una", "es": "Campo D'Una"},
+   "_fonte": "borracharias.com e borrachariaspertodemim.com (cadastros de empresa, sem data); não achei foto nem rede social ativa",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  },
+  {
+   "id": "chaveiro-sao-jorge",
+   "nome": {"pt": "Chaveiro São Jorge", "es": "Cerrajería São Jorge"},
+   "onde": {"pt": "Chaves e fechaduras. Rua Lauro Severiano Müller, 305, Centro de Garopaba.", "es": "Llaves y cerraduras. Rua Lauro Severiano Müller, 305, centro de Garopaba."},
+   "mapa": "Chaveiro São Jorge, Rua Lauro Severiano Müller 305, Garopaba SC",
+   "conferir": true,
+   "tipo": "chave",
+   "curto": "São Jorge",
+   "local": {"pt": "Garopaba", "es": "Garopaba"},
+   "_fonte": "Overture Maps 2026-12-16 (confiança 0,98) + site chaveirogaropaba.com.br; 10 km da casa. O anfitrião conhece um mais perto, na Porto Novo, sem nome ainda",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  },
+  {
+   "id": "mexicano",
+   "nome": "Recanto Mexicano",
+   "secao": "latina",
+   "regiao": "garopaba",
+   "onde": {"pt": "Campo Duna, Garopaba", "es": "Campo Duna, Garopaba"},
+   "desc": {"pt": "Mexicano artesanal.", "es": "Mexicano artesanal."},
+   "preco": 2,
+   "mapa": "Recanto Mexicano, Garopaba SC",
+   "_por_que_fora": "Retirado em 25/12/2026 por decisão da casa."
+  }
+ ]
+}
