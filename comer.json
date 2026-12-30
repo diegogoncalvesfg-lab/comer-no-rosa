@@ -22,6 +22,17 @@
    "mapa": "Engenho do Mar, Praia do Rosa, Imbituba SC"
   },
   {
+   "id": "lua-marinha",
+   "nome": "Lua Marinha",
+   "secao": "frutos",
+   "regiao": "ibiraquera",
+   "onde": {"pt": "Beira da Lagoa de Ibiraquera", "es": "A orillas de la Laguna de Ibiraquera"},
+   "desc": {"pt": "Frutos do mar da chef e pescadora Tais Muradás, com pôr do sol na lagoa; ostras, polvo e risoto são os destaques. Quinta só jantar; sexta a domingo, almoço e jantar.", "es": "Mariscos de la chef y pescadora Tais Muradás, con atardecer en la laguna; ostras, pulpo y risotto son lo más destacado. Jueves solo cena; de viernes a domingo, almuerzo y cena."},
+   "preco": 3,
+   "mapa": "Lua Marinha, Ibiraquera, Imbituba SC",
+   "_fonte": "luamarinha.com.br (endereço R. 41251, horário: qui 18-23h, sex a dom 12-23h; polvo para 2 a R$ 320); Tripadvisor (mesmo horário, avaliações até jan/2026); Overture Maps 2026-12-16 (confiança 0,98). Conferência 30/12/2026"
+  },
+  {
    "id": "san-diego",
    "nome": "San Diego",
    "secao": "areia",
@@ -423,6 +434,17 @@
    "tipo": "merc",
    "curto": "Dunas do Ouvidor",
    "local": {"pt": "Porto Novo", "es": "Porto Novo"}
+  },
+  {
+   "id": "cortes-talhos",
+   "nome": {"pt": "Cortes & Talhos PDR (açougue)", "es": "Cortes & Talhos PDR (carnicería)"},
+   "onde": {"pt": "Açougue de carnes nobres. Av. Porto Novo, sala 4, Praia do Rosa.", "es": "Carnicería de cortes premium. Av. Porto Novo, sala 4, Praia do Rosa."},
+   "mapa": "Cortes & Talhos PDR, Avenida Porto Novo, Praia do Rosa, Imbituba SC",
+   "conferir": false,
+   "_fonte": "solutudo.com.br (Cortes & Talhos PDR Comércio de Carnes Ltda, Av. Porto Novo s/n, sala 4, Ibiraquera); Overture Maps 2026-12-16 (Facebook da loja, confiança 0,92). Horário não encontrado. Conferência 30/12/2026",
+   "tipo": "merc",
+   "curto": "Cortes & Talhos",
+   "local": {"pt": "Rosa", "es": "Rosa"}
   },
   {
    "id": "upa",
