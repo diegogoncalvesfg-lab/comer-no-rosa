@@ -43,6 +43,8 @@ def validar(tab):
     for u in tab.get("utilidades", []):
         if u.get("tipo") not in TIPOS:
             erros.append(f"Serviços, {u.get('id')}: 'tipo' precisa ser um destes: {', '.join(sorted(TIPOS))}.")
+        if u.get("preco") not in (None, 1, 2, 3):
+            erros.append(f"Serviços, {u.get('id')}: 'preco' precisa ser 1, 2, 3 ou null (sem preço).")
     # o site é público: telefone nunca entra
     texto = json.dumps(tab, ensure_ascii=False)
     if re.search(r'"(whatsapp|telefone|fone|celular)"', texto, re.I) or \
