@@ -31,7 +31,7 @@ O campo `_leia`, no começo do arquivo, explica cada campo. O essencial:
   (texto buscado no botão "Como chegar").
 - `grupos`: as faixas de cozinha, na ordem em que aparecem; cada faixa junta seções.
 - `utilidades`: serviços, com `tipo` (saude, farm, merc, carro, chave), `local` (aparece embaixo
-  do nome) e `ordem` (opcional, põe primeiro). `conferir: true` esconde o item do site.
+  do nome), `ordem` (opcional, põe primeiro) e `preco` (opcional, 1 a 3). `conferir: true` esconde o item do site.
 - Campos que começam com `_` são notas internas (fontes, motivo de saída) e não vão para a página.
 - `_fora_do_app`: lugares retirados, com o motivo.
 

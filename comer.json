@@ -1,5 +1,5 @@
 {
- "_leia": "Conteúdo do app Onde comer e serviços no Rosa. 'comer' vem do guia gastronômico do anfitrião: 'secao' (ids de 'secoes'), 'regiao' (ids de 'regioes'), 'preco' 1 a 3 ($ até R$60 · $$ até 130 · $$$ acima, por pessoa) ou null (sem preço), 'mapa' null = sem endereço (delivery), 'curto' = nome curto na grade. 'grupos': faixas de cozinha, cada uma junta seções. 'comer_revisado' = mês da última revisão. 'utilidades': serviços ('tipo' saude, farm, merc, carro, chave; 'local' aparece embaixo do nome; 'ordem' põe primeiro; 'conferir': true = baixa confiança, só aparece na prévia). Campos com _ no começo são notas internas (fontes) e não vão para a página. Nunca coloque telefone neste arquivo: o site é público e a página não é gerada se houver um.",
+ "_leia": "Conteúdo do app Onde comer e serviços no Rosa. 'comer' vem do guia gastronômico do anfitrião: 'secao' (ids de 'secoes'), 'regiao' (ids de 'regioes'), 'preco' 1 a 3 ($ até R$60 · $$ até 130 · $$$ acima, por pessoa) ou null (sem preço), 'mapa' null = sem endereço (delivery), 'curto' = nome curto na grade. 'grupos': faixas de cozinha, cada uma junta seções. 'comer_revisado' = mês da última revisão. 'utilidades': serviços ('tipo' saude, farm, merc, carro, chave; 'local' aparece embaixo do nome; 'ordem' põe primeiro; 'preco' 1 a 3, opcional; 'conferir': true = baixa confiança, só aparece na prévia). Campos com _ no começo são notas internas (fontes) e não vão para a página. Nunca coloque telefone neste arquivo: o site é público e a página não é gerada se houver um.",
  "comer": [
   {
    "id": "refugio",
@@ -25,12 +25,13 @@
    "id": "lua-marinha",
    "nome": "Lua Marinha",
    "secao": "frutos",
-   "regiao": "ibiraquera",
-   "onde": {"pt": "Beira da Lagoa de Ibiraquera", "es": "A orillas de la Laguna de Ibiraquera"},
+   "regiao": "rosa",
+   "onde": {"pt": "Praia do Rosa, na beira da lagoa; acesso por ruas de terra e estacionamento próprio", "es": "Praia do Rosa, a orillas de la laguna; acceso por calles de tierra y estacionamiento propio"},
    "desc": {"pt": "Frutos do mar da chef e pescadora Tais Muradás, com pôr do sol na lagoa; ostras, polvo e risoto são os destaques. Quinta só jantar; sexta a domingo, almoço e jantar.", "es": "Mariscos de la chef y pescadora Tais Muradás, con atardecer en la laguna; ostras, pulpo y risotto son lo más destacado. Jueves solo cena; de viernes a domingo, almuerzo y cena."},
    "preco": 3,
-   "mapa": "Lua Marinha, Ibiraquera, Imbituba SC",
-   "_fonte": "luamarinha.com.br (endereço R. 41251, horário: qui 18-23h, sex a dom 12-23h; polvo para 2 a R$ 320); Tripadvisor (mesmo horário, avaliações até jan/2026); Overture Maps 2026-12-16 (confiança 0,98). Conferência 30/12/2026"
+   "mapa": "Lua Marinha, R. 41251, Ibiraquera, Imbituba SC, 88780-000",
+   "_fonte": "luamarinha.com.br (endereço R. 41251, horário: qui 18-23h, sex a dom 12-23h; polvo para 2 a R$ 320); Tripadvisor (mesmo horário, avaliações até jan/2026); Overture Maps 2026-12-16 (confiança 0,98). Anfitrião 30/12/2026: preço $$$, Praia do Rosa, acesso e estacionamento",
+   "_coord": "-28.11678, -48.65837 (pino da página do restaurante no Facebook, via Overture; a 8 m de rua no OpenStreetMap)"
   },
   {
    "id": "san-diego",
@@ -439,9 +440,11 @@
    "id": "cortes-talhos",
    "nome": {"pt": "Cortes & Talhos PDR (açougue)", "es": "Cortes & Talhos PDR (carnicería)"},
    "onde": {"pt": "Açougue de carnes nobres. Av. Porto Novo, sala 4, Praia do Rosa.", "es": "Carnicería de cortes premium. Av. Porto Novo, sala 4, Praia do Rosa."},
-   "mapa": "Cortes & Talhos PDR, Avenida Porto Novo, Praia do Rosa, Imbituba SC",
+   "preco": 3,
+   "mapa": "Cortes & Talhos PDR - Carnes Nobres, Avenida Porto Novo, Praia do Rosa, Imbituba SC",
    "conferir": false,
-   "_fonte": "solutudo.com.br (Cortes & Talhos PDR Comércio de Carnes Ltda, Av. Porto Novo s/n, sala 4, Ibiraquera); Overture Maps 2026-12-16 (Facebook da loja, confiança 0,92). Horário não encontrado. Conferência 30/12/2026",
+   "_fonte": "solutudo.com.br (Cortes & Talhos PDR Comércio de Carnes Ltda, Av. Porto Novo s/n, sala 4, Ibiraquera); Overture Maps 2026-12-16 (Facebook da loja, confiança 0,92). Horário não encontrado. Anfitrião 30/12/2026: preço $$$",
+   "_coord": "-28.12132, -48.65040 (pino da página da loja no Facebook, via Overture; na Av. Porto Novo, a 9 m do eixo da rua)",
    "tipo": "merc",
    "curto": "Cortes & Talhos",
    "local": {"pt": "Rosa", "es": "Rosa"}

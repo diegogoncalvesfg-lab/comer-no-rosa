@@ -176,7 +176,7 @@
       var xs = us.filter(function (u) { return u.tipo === k[0]; }).map(function (u) { return { n: u.curto || u.nome.pt, u: u }; }).sort(function (a, b) { return (a.u.ordem || 9) - (b.u.ordem || 9) || alfa(a, b); });
       return faixa(t(k[1], k[2]), xs.map(function (x) {
         var u = x.u;
-        return item(esc(x.n), tt(u.local), (u.curto ? '<p class="rota">' + tt(u.nome) + '</p>' : '') + '<p>' + tt(u.onde) + '</p>' + (u.mapa ? ext(mapa(u.mapa), t("Como chegar", "Cómo llegar"), "mapa") : ''), u.conferir);
+        return item(esc(x.n), tt(u.local) + (u.preco ? '<br>' + new Array(u.preco + 1).join("$") : ''), (u.curto ? '<p class="rota">' + tt(u.nome) + '</p>' : '') + '<p>' + tt(u.onde) + '</p>' + (u.mapa ? ext(mapa(u.mapa), t("Como chegar", "Cómo llegar"), "mapa") : ''), u.conferir);
       }), " duas");
     }).join("");
   }
