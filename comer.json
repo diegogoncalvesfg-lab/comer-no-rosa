@@ -1,5 +1,5 @@
 {
- "_leia": "Conteúdo do app Onde comer e serviços no Rosa. 'comer' vem do guia gastronômico do anfitrião: 'secao' (ids de 'secoes'), 'regiao' (ids de 'regioes'), 'preco' 1 a 3 ($ até R$60 · $$ até 130 · $$$ acima, por pessoa) ou null (sem preço), 'mapa' null = sem endereço (delivery), 'curto' = nome curto na grade. 'grupos': faixas de cozinha, cada uma junta seções. 'comer_revisado' = mês da última revisão. 'utilidades': serviços ('tipo' saude, farm, merc, carro, chave; 'local' aparece embaixo do nome; 'ordem' põe primeiro; 'preco' 1 a 3, opcional; 'conferir': true = baixa confiança, só aparece na prévia). Campos com _ no começo são notas internas (fontes) e não vão para a página. Nunca coloque telefone neste arquivo: o site é público e a página não é gerada se houver um.",
+ "_leia": "Conteúdo do app Onde comer e serviços no Rosa. 'comer' vem do guia gastronômico do anfitrião: 'secao' (ids de 'secoes'), 'regiao' (ids de 'regioes'), 'preco' 1 a 3 ($ até R$60 · $$ até 130 · $$$ acima, por pessoa) ou null (sem preço), 'loja' = tipo da loja quando não é restaurante (ex.: Açougue): aparece na grade e tira o valor por pessoa, 'mapa' null = sem endereço (delivery), 'curto' = nome curto na grade. 'grupos': faixas de cozinha, cada uma junta seções. 'comer_revisado' = mês da última revisão. 'utilidades': serviços ('tipo' saude, farm, merc, carro, chave; 'local' aparece embaixo do nome; 'ordem' põe primeiro; 'conferir': true = baixa confiança, só aparece na prévia). Campos com _ no começo são notas internas (fontes) e não vão para a página. Nunca coloque telefone neste arquivo: o site é público e a página não é gerada se houver um.",
  "comer": [
   {
    "id": "refugio",
@@ -179,6 +179,20 @@
    "desc": {"pt": "Cortes na parrilla, nhoque e drinks.", "es": "Cortes a la parrilla, ñoquis y tragos."},
    "mapa": "Marca Toro Parrilla, Garopaba SC",
    "curto": "Marca Toro"
+  },
+  {
+   "id": "cortes-talhos",
+   "nome": "Cortes & Talhos PDR",
+   "secao": "carnes",
+   "regiao": "rosa",
+   "onde": {"pt": "Av. Porto Novo, sala 4, Praia do Rosa", "es": "Av. Porto Novo, sala 4, Praia do Rosa"},
+   "desc": {"pt": "Açougue de carnes nobres, para levar e preparar em casa.", "es": "Carnicería de cortes premium, para llevar y cocinar en casa."},
+   "preco": 3,
+   "loja": {"pt": "Açougue", "es": "Carnicería"},
+   "mapa": "Cortes & Talhos PDR - Carnes Nobres, Avenida Porto Novo, Praia do Rosa, Imbituba SC",
+   "curto": "Cortes & Talhos",
+   "_fonte": "solutudo.com.br (Cortes & Talhos PDR Comércio de Carnes Ltda, Av. Porto Novo s/n, sala 4, Ibiraquera); Overture Maps 2026-12-16 (Facebook da loja, confiança 0,92). Horário não encontrado. Anfitrião 30/12/2026: preço $$$",
+   "_coord": "-28.12132, -48.65040 (pino da página da loja no Facebook, via Overture; na Av. Porto Novo, a 9 m do eixo da rua)"
   },
   {
    "id": "chiang-mai",
@@ -435,19 +449,6 @@
    "tipo": "merc",
    "curto": "Dunas do Ouvidor",
    "local": {"pt": "Porto Novo", "es": "Porto Novo"}
-  },
-  {
-   "id": "cortes-talhos",
-   "nome": {"pt": "Cortes & Talhos PDR (açougue)", "es": "Cortes & Talhos PDR (carnicería)"},
-   "onde": {"pt": "Açougue de carnes nobres. Av. Porto Novo, sala 4, Praia do Rosa.", "es": "Carnicería de cortes premium. Av. Porto Novo, sala 4, Praia do Rosa."},
-   "preco": 3,
-   "mapa": "Cortes & Talhos PDR - Carnes Nobres, Avenida Porto Novo, Praia do Rosa, Imbituba SC",
-   "conferir": false,
-   "_fonte": "solutudo.com.br (Cortes & Talhos PDR Comércio de Carnes Ltda, Av. Porto Novo s/n, sala 4, Ibiraquera); Overture Maps 2026-12-16 (Facebook da loja, confiança 0,92). Horário não encontrado. Anfitrião 30/12/2026: preço $$$",
-   "_coord": "-28.12132, -48.65040 (pino da página da loja no Facebook, via Overture; na Av. Porto Novo, a 9 m do eixo da rua)",
-   "tipo": "merc",
-   "curto": "Cortes & Talhos",
-   "local": {"pt": "Rosa", "es": "Rosa"}
   },
   {
    "id": "upa",
