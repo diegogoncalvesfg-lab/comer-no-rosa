@@ -27,11 +27,11 @@ Edite direto no GitHub (ícone do lápis). Ao salvar, a página se atualiza em c
 O campo `_leia`, no começo do arquivo, explica cada campo. O essencial:
 
 - `comer`: cada lugar tem `nome`, `curto` (nome na grade), `secao`, `regiao`, `desc`, `onde`,
-  `preco` (1 = até R$ 60, 2 = até R$ 130, 3 = acima, por pessoa; `null` = sem preço) e `mapa`
+  `preco` (1 = até R$ 60, 2 = até R$ 130, 3 = acima, por pessoa; `null` = sem preço; `loja`, opcional, diz o tipo quando não é restaurante, como Açougue, e tira o valor por pessoa) e `mapa`
   (texto buscado no botão "Como chegar").
 - `grupos`: as faixas de cozinha, na ordem em que aparecem; cada faixa junta seções.
 - `utilidades`: serviços, com `tipo` (saude, farm, merc, carro, chave), `local` (aparece embaixo
-  do nome), `ordem` (opcional, põe primeiro) e `preco` (opcional, 1 a 3). `conferir: true` esconde o item do site.
+  do nome) e `ordem` (opcional, põe primeiro). `conferir: true` esconde o item do site.
 - Campos que começam com `_` são notas internas (fontes, motivo de saída) e não vão para a página.
 - `_fora_do_app`: lugares retirados, com o motivo.
 
